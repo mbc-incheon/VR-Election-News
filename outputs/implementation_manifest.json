@@ -1,12 +1,12 @@
 {
-  "captured_at": "2026-12-16T11:12:54.579865+09:00",
+  "captured_at": "2026-12-16T11:13:14.788948+09:00",
   "repository": "https://github.com/mbc-incheon/VR-Election-News",
   "release_version": "2.0.0",
   "imported_from": {
     "repository": "https://github.com/mbc-incheon/election-analysis-project-01",
     "commit": "00ac79dc6ec77d6bd4c1e883e152fd78f2e3ab91"
   },
-  "repository_base_commit": "0faaeb5dd4bf549ed34ad9e221b7cc3b3934558f",
+  "repository_base_commit": "72eecb1fa00220caba8442fe955454a7fdbf9271",
   "note": "Base commit is the parent context before this manifest is committed; exact publication commit is in Git history.",
   "runtime": {
     "python": "3.12.10"
