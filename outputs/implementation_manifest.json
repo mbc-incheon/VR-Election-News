@@ -1,12 +1,12 @@
 {
-  "captured_at": "2026-11-27T18:15:50.820827+09:00",
+  "captured_at": "2026-12-16T11:12:54.579865+09:00",
   "repository": "https://github.com/mbc-incheon/VR-Election-News",
   "release_version": "2.0.0",
   "imported_from": {
     "repository": "https://github.com/mbc-incheon/election-analysis-project-01",
     "commit": "00ac79dc6ec77d6bd4c1e883e152fd78f2e3ab91"
   },
-  "repository_base_commit": "3ceb10ea314416f1950f3359dae05f44ca73d55c",
+  "repository_base_commit": "0faaeb5dd4bf549ed34ad9e221b7cc3b3934558f",
   "note": "Base commit is the parent context before this manifest is committed; exact publication commit is in Git history.",
   "runtime": {
     "python": "3.12.10"
@@ -44,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 52753,
-      "sha256": "8a62e311b7be187fb5ded2455d753be0d50175499803bfb0b6f2f51e6b133737"
+      "bytes": 54879,
+      "sha256": "2bb0df35761f2d4e18931efa25fe015cb1f8d23d1107274b69f9b24e2eedb03c"
     },
     {
       "path": "compose.yaml",
@@ -528,19 +528,24 @@
       "sha256": "1909c50709b033f05366d1d3b330dd3553e9b7cfb754839d64e2fd340c8b84b5"
     },
     {
+      "path": "election-news-server/static/studio-video.js",
+      "bytes": 3713,
+      "sha256": "1c509a5d923aa99492cec412d9aa461a21ab5a2248f323bcf5fc122365fb2938"
+    },
+    {
       "path": "election-news-server/static/studio.css",
-      "bytes": 3507,
-      "sha256": "a4b24c8e2c7fe24a3f41d951aef94514231b9b04c099a14e786ecf9556f1f6d0"
+      "bytes": 4155,
+      "sha256": "9b8cc2ea064866f76780cf219a91ba69eaa70ea21061aed4890dfa57c3773e09"
     },
     {
       "path": "election-news-server/static/studio.html",
-      "bytes": 2994,
-      "sha256": "f1eae8fe0c1eeb5975cf8319783cf95b8fbf8d34c769ee666d07c9673876bdec"
+      "bytes": 3784,
+      "sha256": "101837e4094bfb80ad7d24e65c10ce82c8c6ea658f6315fe45bc48edf06806d6"
     },
     {
       "path": "election-news-server/static/studio.js",
-      "bytes": 12589,
-      "sha256": "0b36d1b114ec0311cf2c2a93a82462f3da726f4704c31fb564189740a30fa4ac"
+      "bytes": 12716,
+      "sha256": "2e8ce559115c074c825881bb82c89ab3a5c12c282b3748a3d809fda885a58b3b"
     },
     {
       "path": "election-news-server/static/vendor/OrbitControls.js",
@@ -850,7 +855,7 @@
     {
       "path": "outputs/integration_results.json",
       "bytes": 1440,
-      "sha256": "43d82ae00db500d6589612c291c3bf67dc98a086ba918e72ce35ae71809688ac"
+      "sha256": "534f28fe7488f52ee7fabdec8197d81ad5bb3e66a1dea444670aa71a35cf4195"
     },
     {
       "path": "outputs/openapi_data.json",
@@ -868,14 +873,9 @@
       "sha256": "3312e53846ee32d21e9569dd86b6e7e2b8b202877c378a993480ed073976610c"
     },
     {
-      "path": "outputs/presentation/VR_선거보도_시스템_프로젝트_발표_완성본.pptx",
-      "bytes": 223267,
-      "sha256": "0c15c0b6fb6711c3a1899546c08995c738db7fd7102c4c300ebb8acc10183ffe"
-    },
-    {
-      "path": "outputs/presentation/발표자_대본.txt",
-      "bytes": 7540,
-      "sha256": "f9b1012c00403479d882649a4af965cc56601e000bfd80424f8c5462ab3e7ec5"
+      "path": "outputs/presentation/VR_선거보도_시스템_발표자료_보트뷰_강신영_최종본.pptx",
+      "bytes": 371738,
+      "sha256": "ffd21b4ce942fea312835a49286b10fb4af4d24bf1d61bf3948c0374ccb1dbc3"
     },
     {
       "path": "outputs/production-workspace-verification.json",
@@ -1184,18 +1184,18 @@
     },
     {
       "path": "outputs/test_approved_bundle.json",
-      "bytes": 3916,
-      "sha256": "5d7ec19b50954eabdb76d70955d5c01ecf24f62877a441a9985b68683b2ea19c"
+      "bytes": 7026,
+      "sha256": "5ef16fca2f0f8d4354f67c5ea6175aa6ffc0336192e261cbe161e0c5e2059033"
     },
     {
       "path": "outputs/test_audit_log.json",
-      "bytes": 11714,
-      "sha256": "f8fd06c58a08e1b4ecf3f48e9891462b710c3e38e635ff84a749f9e51448f30c"
+      "bytes": 13634,
+      "sha256": "a0f2af854a183f5640fd575998e64c3b7c50fdac6b8937e7eaadd989993421e6"
     },
     {
       "path": "outputs/test_blocked_article.json",
-      "bytes": 2733,
-      "sha256": "60e3581e22c3cfe8268659d1aa314cecc208c8746a46e07aa30ace24faba7faa"
+      "bytes": 4997,
+      "sha256": "9762d088fbb87fb02d9ba469ef82774c341b4f79e6a19a0db3f93dd87b43d10a"
     },
     {
       "path": "outputs/ui_logic_results.json",
@@ -1205,7 +1205,7 @@
     {
       "path": "outputs/unit_results.xml",
       "bytes": 9778,
-      "sha256": "d14160fd5f0b49c7a517191c2ebe170a014a3c18486dfd9d9f8e80f38da92437"
+      "sha256": "769fb57743e04550532d4f28e0be167807ae49046e8d141b9fc2c49ab151aa29"
     },
     {
       "path": "requirements.txt",
@@ -1366,6 +1366,11 @@
       "path": "scripts/test_studio_context.cjs",
       "bytes": 2231,
       "sha256": "641378442d8e495fbdf31b803ebcc147f0f12d3f694c66f15738a811d9146307"
+    },
+    {
+      "path": "scripts/test_studio_video.cjs",
+      "bytes": 2407,
+      "sha256": "b14a0b5264834bb84c4b4adebf525ce35f0a5d1393dc2c4e7a98ed4931bcc7aa"
     },
     {
       "path": "scripts/test_workflow_guidance.cjs",

@@ -1,3 +1,4 @@
+import {attachWallVideo} from './studio-video.js?v=20261127-video';
 import {addAnchorWall} from './studio-anchor-wall.js?v=20261127-original-image';
 import {candidateColor} from './candidate-colors.js';
 import * as THREE from 'three';
@@ -23,6 +24,7 @@ function init(){
  box(15.8,7.8,.4,0,5,-6.5,'#244c65');
  screenCanvas=document.createElement('canvas');screenCanvas.width=2048;screenCanvas.height=1024;screenTexture=new THREE.CanvasTexture(screenCanvas);screenTexture.colorSpace=THREE.SRGBColorSpace;
  const display=new THREE.Mesh(new THREE.PlaneGeometry(15.2,7.2),new THREE.MeshBasicMaterial({map:screenTexture}));display.position.set(0,5,-6.25);scene.add(display);
+ attachWallVideo(display,renderer,camera,screenTexture);
  // Large circular glass desk with a brushed metal rim and pedestal.
  const glass=new THREE.MeshPhysicalMaterial({color:'#bfdfeb',metalness:.25,roughness:.13,transparent:true,opacity:.58,depthWrite:false,side:THREE.DoubleSide});
  const desk=new THREE.Mesh(new THREE.CylinderGeometry(4.8,4.8,.16,128),glass);desk.position.set(0,1.65,5.8);desk.receiveShadow=true;scene.add(desk);
