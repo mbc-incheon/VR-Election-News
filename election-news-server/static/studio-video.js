@@ -12,7 +12,9 @@ export function attachWallVideo(display,renderer,camera,resultTexture){
  showResults();release();url=URL.createObjectURL(selected);video.src=url;video.hidden=false;status.textContent=selected.name+' · 불러오는 중';video.load();
  };
  video.onloadedmetadata=()=>{if(!url||!video.videoWidth||!video.videoHeight)return;const ratio=video.videoWidth/video.videoHeight,wall=15.2/7.2;plane.scale.set(ratio>wall?1:ratio/wall,ratio>wall?wall/ratio:1,1);texture=new THREE.VideoTexture(video);texture.colorSpace=THREE.SRGBColorSpace;plane.material.map=texture;plane.material.needsUpdate=true;play.disabled=false;status.textContent=file.files?.[0]?.name||'선택한 영상';start();};
- video.onplay=()=>{showVideo();play.textContent='일시정지';};video.onpause=()=>{play.textContent='재생';};video.onended=()=>{play.textContent='다시 재생';status.textContent='재생이 끝났습니다. 다시 재생하거나 개표 화면으로 돌아가세요.';};
+ video.onplay=()=>{showVideo();play.textContent='일시정지';status.textContent=(file.files?.[0]?.name||'선택한 영상')+' · 재생 중';};
+ video.onpause=()=>{play.textContent='재생';if(active&&!video.ended)status.textContent=(file.files?.[0]?.name||'선택한 영상')+' · 일시정지';};
+ video.onended=()=>{play.textContent='다시 재생';status.textContent='재생이 끝났습니다. 다시 재생하거나 개표 화면으로 돌아가세요.';};
  video.onerror=()=>{if(!url)return;showResults();release();video.hidden=true;status.textContent='이 영상 형식이나 코덱을 재생할 수 없습니다. H.264 MP4 또는 WebM 파일을 선택하세요.';};
  play.onclick=()=>{if(!texture)return;if(video.paused||!active)start();else video.pause();};back.onclick=()=>{showResults();status.textContent='중앙 월을 개표 화면으로 전환했습니다. 재생을 누르면 영상으로 돌아갑니다.';};
  const ray=new THREE.Raycaster(),point=new THREE.Vector2();renderer.domElement.addEventListener('pointerdown',e=>{pointer={x:e.clientX,y:e.clientY,button:e.button}});
